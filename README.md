@@ -11,6 +11,9 @@ A Custom PCB Badge for fallout
 ### This is a nfc badge that will show my instagram!
 > You can change what it should display!!
 
+#### Schematic
+<img width="1710" height="1112" alt="image" src="https://github.com/user-attachments/assets/1cda2f48-f3b4-4487-96fa-035b921fec00" />
+
 #### BOM links
 
 - https://jlcpcb.com/partdetail/21832-CL10B224KA8NNNC/C21120
